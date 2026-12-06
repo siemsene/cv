@@ -8,11 +8,21 @@ const mods = import.meta.glob<{ default: ImageMetadata }>(
   '/photos/*.{png,jpg,jpeg,webp}',
   { eager: true },
 );
-const imgs = Object.values(mods).map((m) => m.default);
+// Optional horizontal focus for wide photos whose subject is off-center, as a
+// CSS object-position (keyed by filename). Photos not listed are centered.
+const focus: Record<string, string> = {
+  'Selfie with a laughing bronze statue.png': '0% 50%',
+  'Sunny rooftop portrait above red-tiled roofs-1.png': '100% 50%',
+};
+const entries = Object.entries(mods);
 const optimized = await Promise.all(
-  imgs.map((src) => getImage({ src, width: 720, format: 'webp' })),
+  entries.map(([, m]) => getImage({ src: m.default, width: 720, format: 'webp' })),
 );
-const urls = optimized.map((o) => o.src);
+const photos = optimized.map((o, i) => ({
+  src: o.src,
+  pos: focus[entries[i][0].split('/').pop()!] ?? '50% 50%',
+}));
+const urls = photos.map((p) => p.src);
 const fallback = urls[0];
 ---
 
@@ -39,11 +49,13 @@ const fallback = urls[0];
     </noscript>
   )}
 </div>
-<script is:inline define:vars={{ urls }}>
+<script is:inline define:vars={{ photos }}>
   // Pick one optimized photo at random so only that image is downloaded.
   const box = document.currentScript.previousElementSibling;
   const el = box && box.querySelector('img');
-  if (el && urls.length) {
-    el.src = urls[(Math.random() * urls.length) | 0];
+  if (el && photos.length) {
+    const p = photos[(Math.random() * photos.length) | 0];
+    el.style.objectPosition = p.pos;
+    el.src = p.src;
   }
 </script>
