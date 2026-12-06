@@ -38,6 +38,7 @@ export interface Publication {
   url?: string; note?: string; citations?: number;
 }
 export interface Repository { url: string; description: string; }
+export interface App { url: string; name: string; description: string; }
 export interface EditorialRole { role: string; years: string; }
 export interface Editorial { journal: string; roles: EditorialRole[]; }
 export interface DoctoralStudent {
@@ -59,6 +60,7 @@ export interface CV {
   admin_initiatives: AdminInitiative[];
   publications: Publication[];
   repositories: Repository[];
+  apps?: App[];
   websites: Repository[];
   editorial: Editorial[];
   ad_hoc_reviewing?: string;

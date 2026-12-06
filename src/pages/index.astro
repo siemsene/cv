@@ -322,6 +322,22 @@ const bioParagraphs = (cv.profile.bio ?? '')
 
         <!-- Software & Sites -->
         <Section id="software" eyebrow="Open Source & Web" title="Software & Sites">
+          {cv.apps && cv.apps.length > 0 && (
+            <div class="mb-10">
+              <h3 class="eyebrow mb-4 text-ink-soft">Live Classroom Apps</h3>
+              <ul class="grid gap-x-10 gap-y-3 sm:grid-cols-2">
+                {cv.apps.map((a) => (
+                  <li>
+                    <a href={a.url} target="_blank" rel="noopener" class="link-underline font-serif font-medium text-ink">
+                      {a.name}
+                    </a>
+                    <span class="ml-1.5 font-grotesk text-xs text-ink-faint">{a.url.replace('https://', '').replace(/\/$/, '')}</span>
+                    <p class="text-sm leading-snug text-ink-faint">{a.description}</p>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
           <div class="grid gap-10 sm:grid-cols-2">
             <div>
               <h3 class="eyebrow mb-4 text-ink-soft">GitHub Repositories</h3>

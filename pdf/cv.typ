@@ -287,6 +287,23 @@
 //  Software & sites
 // =====================================================================
 #section("Software & Websites")
+#if data.at("apps", default: ()).len() > 0 {
+  text(font: sans, size: 8pt, weight: "bold", fill: faint)[LIVE CLASSROOM APPS]
+  v(0.2em)
+  grid(
+    columns: (1fr, 1fr),
+    column-gutter: 1.2em,
+    row-gutter: 0.7em,
+    ..data.apps.map(a => block(breakable: false, {
+      link(a.url)[#text(weight: "bold", size: 9.5pt)[#a.name]]
+      h(0.4em)
+      text(font: sans, size: 8pt, fill: faint)[#a.url.replace("https://", "").trim("/")]
+      linebreak()
+      text(fill: faint, size: 9pt)[#a.description]
+    }))
+  )
+  v(0.6em)
+}
 #grid(
   columns: (1fr, 1fr),
   column-gutter: 1.2em,

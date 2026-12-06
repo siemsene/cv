@@ -704,6 +704,33 @@ repositories:
   - url: https://github.com/siemsene/teamforge
     description: Classroom team allocation software
 
+# Live classroom apps (all free to use; shown with their game names).
+apps:
+  - url: https://newsvendor.edutool.org/
+    name: Croissant Lab
+    description: Newsvendor game on inventory decisions and the asymmetric cost of ordering too much or too little
+  - url: https://beergame.edutool.org/
+    name: The Beer Game
+    description: Online version of the classic supply chain game that demonstrates the bullwhip effect
+  - url: https://edgame.edutool.org/
+    name: Emergency!
+    description: Emergency department simulation on queuing, capacity and patient flow
+  - url: https://resilience.edutool.org/
+    name: Supply Chain Resilience Game
+    description: Teams place sourcing orders through rounds of disruption and compete on cash and resilience
+  - url: https://checkoutrush.edutool.org/
+    name: Checkout Rush
+    description: Project management simulation on precedence and resource constraints and parallel work
+  - url: https://kanban.edutool.org/
+    name: Ship It!
+    description: Kanban game comparing push and pull workflows, WIP limits and Little's Law
+  - url: https://piece-keepers.edutool.org/
+    name: The Piece Keepers
+    description: Sealed-bid puzzle market on forecasting under commitment and the winner's curse
+  - url: https://portfolio.edutool.org/
+    name: Project Portfolio Simulation
+    description: Teams run an AI-biotech firm and choose projects to fund under cash, people and space limits
+
 websites:
   - url: https://edutool.org/
     description: Website to share classroom apps
@@ -836,6 +863,11 @@ doctoral_students:
     role: Committee Member
     year: "’20"
     placement: "Placed at Brigham Young University"
+  - name: Joan Stip
+    institution: Eindhoven University of Technology
+    role: Committee Member
+    year: "’26"
+    placement: "Working at ASML"
 
 # ---------------------------------------------------------------------
 society_leadership:
@@ -916,6 +948,9 @@ teaching_note: >-
   Listed on the Illinois List of Teachers Ranked as Excellent for Fall ’05,
   Spring ’06, Fall ’06 and Spring ’07.
 teaching:
+  - { semester: "Fall ’26", course: "OTM 452: Project Management", role: Instructor, rating: "Pending" }
+  - { semester: "Fall ’26", course: "OTM 452: Project Management", role: Instructor, rating: "Pending" }
+  - { semester: "Fall ’26", course: "OTM 752: Project Management", role: Instructor, rating: "Pending" }
   - { semester: "Spring ’26", course: "Ops. and Sup. Chain Mgmt (Lisbon MBA)", role: Instructor, rating: "6.8/7.0" }
   - { semester: "Spring ’25", course: "Transition to Executive Management (Exec Ed)", role: Instructor, rating: "7.0/7.0" }
   - { semester: "Spring ’25", course: "Operations & Supply Chain (Custom Exec Ed)", role: Instructor, rating: "6.8/7.0" }
