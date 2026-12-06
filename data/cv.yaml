@@ -43,7 +43,7 @@ profile:
     - label: Blog
       url: https://blog.edutool.org/
     - label: OM List
-      url: https://omlist.edutool.org/
+      url: https://omlist.edutool.org/schools/university-of-wisconsin-madison/faculty/enno-siemsen
     - label: GitHub
       url: https://github.com/siemsene
     - label: OpenAlex
@@ -736,7 +736,8 @@ websites:
     description: Website to share classroom apps
   - url: https://blog.edutool.org/
     description: Blog about vibe coding apps
-  - url: https://omlist.edutool.org/
+  - url: https://omlist.edutool.org/schools/university-of-wisconsin-madison/faculty/enno-siemsen
+    label: omlist.edutool.org
     description: Directory of all faculty in OM/SCM
   - url: https://dfep.netlify.app/
     description: Website for the book "Demand Forecasting for Executives and Professionals"

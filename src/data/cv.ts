@@ -37,7 +37,7 @@ export interface Publication {
   volume?: string; issue?: string; pages?: string; doi?: string;
   url?: string; note?: string; citations?: number;
 }
-export interface Repository { url: string; description: string; }
+export interface Repository { url: string; description: string; label?: string; }
 export interface App { url: string; name: string; description: string; }
 export interface EditorialRole { role: string; years: string; }
 export interface Editorial { journal: string; roles: EditorialRole[]; }

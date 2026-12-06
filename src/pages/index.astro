@@ -358,7 +358,7 @@ const bioParagraphs = (cv.profile.bio ?? '')
                 {cv.websites.map((w) => (
                   <li>
                     <a href={w.url} target="_blank" rel="noopener" class="link-underline font-serif font-medium text-ink">
-                      {w.url.replace('https://', '').replace(/\/$/, '')}
+                      {w.label ?? w.url.replace('https://', '').replace(/\/$/, '')}
                     </a>
                     <p class="text-sm leading-snug text-ink-faint">{w.description}</p>
                   </li>

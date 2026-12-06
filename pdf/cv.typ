@@ -321,7 +321,7 @@
     text(font: sans, size: 8pt, weight: "bold", fill: faint)[WEBSITES]
     for w in data.websites {
       block(above: 0.35em, below: 0.35em, {
-        link(w.url)[#text(weight: "bold", size: 9.5pt)[#w.url.replace("https://", "").trim("/")]]
+        link(w.url)[#text(weight: "bold", size: 9.5pt)[#w.at("label", default: w.url.replace("https://", "").trim("/"))]]
         linebreak()
         text(fill: faint, size: 9pt)[#w.description]
       })
